@@ -87,3 +87,41 @@ dividindo o projeto em três camadas principais:
    tradicionais e eficientes Widgets do Flutter.
 
 ---
+
+## Preview
+
+![Game](./assets/game.png)
+*Exemplo de uma partida em andamento no modo escuro com um tabuleiro 4x4.*
+
+
+---
+
+## Build
+
+### Pré-requisitos
+Certifique-se de ter o [Flutter SDK](https://flutter.dev/docs/get-started/install) instalado e configurado na sua máquina.
+
+### Passos para rodar localmente
+
+Instale as dependências do Flutter e do Flame:
+
+```bash
+flutter pub get
+```
+
+Execute o projeto no seu emulador, navegador ou dispositivo conectado:
+```bash
+flutter run
+```
+
+Gerando o Executável (Build)
+
+Para gerar o arquivo de instalação (APK) para Android:
+```bash
+flutter build apk
+```
+
+Para compilar para desktop (Linux), caso tenha as dependências nativas configuradas:
+```bash
+flutter build linux
+```
